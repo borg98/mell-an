@@ -43,3 +43,7 @@ body {
   background: var(--color-heading);
   border-radius: 999px;
 }
+
+main {
+  max-width: 450px;
+}
