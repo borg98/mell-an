@@ -20,7 +20,7 @@ export default async function AdminPage() {
   const { data: rsvps, error } = await getAllRsvps();
 
   return (
-    <main className="mx-auto max-w-6xl">
+    <main className="mx-auto max-w-6xl pt-8">
       <div className="flex items-center justify-between gap-4">
         <h1 className="text-2xl text-heading">OSA</h1>
         <form action={logoutAdmin}>
