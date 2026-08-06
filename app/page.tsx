@@ -33,7 +33,7 @@ export default function Home() {
           </p>
           <div className="relative aspect-3/4 h-full w-full">
             <Image
-              src="/images/landning_exempel.jpg"
+              src="/images/landning.jpg"
               fill
               alt="Landning exempel"
               className="object-cover"
