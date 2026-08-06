@@ -21,7 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={libreCaslonDisplay.className}>
-      <body className="p-8 flex flex-col justify-center items-center">
+      <body className="p-8 flex flex-col justify-center items-center bg-background">
         <SiteMenu />
         {children}
       </body>

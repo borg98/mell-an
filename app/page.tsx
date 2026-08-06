@@ -6,7 +6,7 @@ import Image from "next/image";
 export default function Home() {
   return (
     <main className="flex w-full flex-col items-center">
-      <div className="flex h-[calc(100svh-64px)] max-h-192 w-full flex-col items-center justify-between">
+      <div className="flex h-svh max-h-192 w-full flex-col items-center justify-between">
         <h1 className="mt-8 text-right text-[20vw] leading-none text-heading md:text-[153px]">
           Melissa & <br />
           Anton
