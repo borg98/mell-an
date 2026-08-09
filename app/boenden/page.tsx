@@ -3,14 +3,19 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function BoendenPage() {
-    return <main className="min-h-[calc(100svh-64px)] flex flex-col items-center gap-8">
-        <h1 className="text-[18vw] md:text-[153px] text-heading">
+    return <main className="min-h-[calc(100dvh-64px)] flex flex-col items-center gap-8">
+        <h1 className="text-[14vw] md:text-[153px] text-heading text-center">
             Location & Boenden
         </h1>
         <div className="flex flex-col gap-6">
             <h2 className="text-heading-alt text-5xl">Blankko</h2>
-            <div className="relative w-full aspect-video">
-                <Image src="/images/blankko.jpg" alt="Blankko" fill className="object-cover object-bottom-left" />
+            <div className="grid grid-cols-2 gap-4">
+                <div className="relative w-full aspect-3/4">
+                    <Image src="/images/lokal1.jpeg" alt="Blankko" fill className="object-cover object-bottom-left" />
+                </div>
+                <div className="relative w-full aspect-3/4">
+                    <Image src="/images/lokal2.jpeg" alt="Blankko" fill className="object-cover object-bottom-left" />
+                </div>
             </div>
             <p>Anton ville ha en lokal i bergen och Melissa ville ha en lokal vid havet, så vi kompromissade och valde en lokal precis vid havet! Med Medelhavet som granne och en solnedgång som (förhoppningsvis!) levererar känns det som den perfekta platsen för att säga ja och sedan fira ordentligt tillsammans med er.</p>
             <div className="flex gap-4">

@@ -6,7 +6,7 @@ import Image from "next/image";
 export default function Home() {
   return (
     <main className="flex w-full flex-col items-center">
-      <div className="flex h-svh max-h-192 w-full flex-col items-center justify-between">
+      <div className="flex h-[calc(100dvh-64px)] w-full flex-col items-center justify-between">
         <h1 className="mt-8 text-right text-[20vw] leading-none text-heading md:text-[153px]">
           Melissa & <br />
           Anton
@@ -22,7 +22,7 @@ export default function Home() {
         <CountdownTimer targetDate={new Date("2027-05-08T10:00:00Z")} />
         <ScrollDownArrow targetId="welcome-message-container" />
       </div>
-      <div id="welcome-message-container" className="mt-4 h-svh w-full pt-16">
+      <div id="welcome-message-container" className="mt-4 h-dvh w-full pt-16">
         <div className="flex w-full flex-col gap-4">
           <p className="text-xl text-foreground">
             Vi gifter oss…

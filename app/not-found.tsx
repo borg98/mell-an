@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <main className="h-[calc(100svh-64px)] flex flex-col items-center justify-center gap-6 text-center">
+    <main className="h-[calc(100dvh-64px)] flex flex-col items-center justify-center gap-6 text-center">
       <h1 className="text-[18vw] md:text-[120px] text-heading leading-none">
         Vi återkommer…
       </h1>
