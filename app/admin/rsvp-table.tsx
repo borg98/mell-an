@@ -165,7 +165,7 @@ export function RsvpTable({ rsvps }: Props) {
   );
 
   return (
-    <div className="mt-8 flex flex-col gap-4">
+    <div className="mt-8 flex min-w-0 flex-col gap-4">
       <div className="flex items-center justify-between gap-4">
         <p className="text-muted">{rsvps.length} OSA</p>
         <button
@@ -177,7 +177,7 @@ export function RsvpTable({ rsvps }: Props) {
         </button>
       </div>
 
-      <div className="admin-table-scroll">
+      <div className="admin-table-scroll min-w-0">
         <table className="w-full min-w-3xl border-collapse text-left text-sm">
           <thead>
             <tr className="border-b border-border text-heading">

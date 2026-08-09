@@ -25,6 +25,7 @@ body {
 /* Always-visible horizontal scrollbar for the admin RSVP table */
 .admin-table-scroll {
   overflow-x: auto;
+  max-width: 100%;
   padding-bottom: 0.25rem;
   scrollbar-width: thin;
   scrollbar-color: var(--color-heading) var(--color-border);
