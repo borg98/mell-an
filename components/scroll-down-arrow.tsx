@@ -8,7 +8,13 @@ type ScrollDownArrowProps = {
 export function ScrollDownArrow({ targetId, className }: ScrollDownArrowProps) {
   function handleClick() {
     const target = document.getElementById(targetId);
-    target?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (!target) return;
+
+    const header = document.getElementById("site-header");
+    const offset = header?.getBoundingClientRect().height ?? 72;
+    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+
+    window.scrollTo({ top, behavior: "smooth" });
   }
 
   return (

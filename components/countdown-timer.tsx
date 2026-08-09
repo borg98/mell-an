@@ -58,7 +58,7 @@ export function CountdownTimer({ targetDate, className }: CountdownTimerProps) {
 
   return (
     <div
-      className={`flex items-start justify-center gap-4 sm:gap-8 ${className ?? ""}`}
+      className={`flex items-start justify-center gap-4 ${className ?? ""}`}
       role="timer"
       aria-live="polite"
       aria-atomic="true"
@@ -68,10 +68,10 @@ export function CountdownTimer({ targetDate, className }: CountdownTimerProps) {
           key={key}
           className="flex min-w-14 flex-col items-center sm:min-w-18"
         >
-          <span className="text-4xl tabular-nums leading-none tracking-tight text-black sm:text-5xl">
+          <span className="text-[10vw] tabular-nums leading-none tracking-tight text-black sm:text-5xl">
             {pad(display[key])}
           </span>
-          <span className="mt-2 text-[0.65rem] uppercase tracking-[0.18em] text-muted sm:text-xs">
+          <span className="mt-2 text-[2vw] uppercase tracking-[0.18em] text-muted sm:text-xs">
             {label}
           </span>
         </div>

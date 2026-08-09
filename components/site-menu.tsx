@@ -45,6 +45,7 @@ export function SiteMenu() {
   return (
     <>
       <div
+        id="site-header"
         className={`bg-background w-screen h-18 sticky top-0 left-0 right-0 z-50 transition-shadow duration-200 ease-in-out ${scrolled ? "shadow-[0_4px_6px_-4px_rgb(0_0_0_/0.12)]" : "shadow-none"
           } ${open ? "bg-transparent shadow-none" : "bg-background"}`}
       >
