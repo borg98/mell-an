@@ -18,6 +18,7 @@ export async function submitRsvp(
       email: String(formData.get("email") ?? ""),
       saturday: formData.get("saturday") === "on",
       friday: formData.get("friday") === "on",
+      cannot_attend: formData.get("cannot_attend") === "on",
       food_preferences: String(formData.get("food_preferences") ?? "") || null,
       song_title: String(formData.get("song_title") ?? "") || null,
       song_artist: String(formData.get("song_artist") ?? "") || null,

@@ -21,6 +21,12 @@ export async function createRsvp(
   if (!email) {
     return { data: null, error: "Email is required" };
   }
+  if (!input.friday && !input.saturday && !input.cannot_attend) {
+    return {
+      data: null,
+      error: "Kryssa i om du kommer eller om du inte kan komma.",
+    };
+  }
 
   const supabase = createServerClient();
   // Insert only — no `.select()`. Returning the row requires a SELECT RLS
@@ -31,6 +37,7 @@ export async function createRsvp(
     email,
     friday: input.friday,
     saturday: input.saturday,
+    cannot_attend: input.cannot_attend,
     food_preferences: input.food_preferences?.trim() || null,
     song_title: input.song_title?.trim() || null,
     song_artist: input.song_artist?.trim() || null,
@@ -65,9 +72,14 @@ export async function getAllRsvps(): Promise<{
   return { data: data ?? [], error: null };
 }
 
-/** Count Friday / Saturday attendance. */
+/** Count Friday / Saturday attendance and declines. */
 export async function getRsvpStats(): Promise<{
-  data: { friday: number; saturday: number; total: number } | null;
+  data: {
+    friday: number;
+    saturday: number;
+    cannot_attend: number;
+    total: number;
+  } | null;
   error: string | null;
 }> {
   const { data, error } = await getAllRsvps();
@@ -77,9 +89,10 @@ export async function getRsvpStats(): Promise<{
 
   const friday = data.filter((r) => r.friday).length;
   const saturday = data.filter((r) => r.saturday).length;
+  const cannot_attend = data.filter((r) => r.cannot_attend).length;
 
   return {
-    data: { friday, saturday, total: data.length },
+    data: { friday, saturday, cannot_attend, total: data.length },
     error: null,
   };
 }

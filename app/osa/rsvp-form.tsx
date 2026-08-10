@@ -1,26 +1,57 @@
 "use client";
 
-import { useActionState, useEffect, useRef } from "react";
+import {
+  useActionState,
+  useEffect,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import { submitRsvp, type RsvpFormState } from "./actions";
 import { SquareCheckbox } from "./square-checkbox";
 import { UnderlineField } from "./underline-field";
 
 const initialState: RsvpFormState = { error: null, success: false };
+const attendanceError = "Kryssa i om du kommer eller om du inte kan komma.";
 
 export function RsvpForm() {
   const [state, formAction, pending] = useActionState(submitRsvp, initialState);
   const formRef = useRef<HTMLFormElement>(null);
+  const [clientError, setClientError] = useState<string | null>(null);
 
   useEffect(() => {
     if (state.success) {
       formRef.current?.reset();
+      setClientError(null);
     }
   }, [state.success]);
+
+  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    const form = event.currentTarget;
+    const friday = form.elements.namedItem("friday") as HTMLInputElement | null;
+    const saturday = form.elements.namedItem(
+      "saturday",
+    ) as HTMLInputElement | null;
+    const cannotAttend = form.elements.namedItem(
+      "cannot_attend",
+    ) as HTMLInputElement | null;
+
+    if (!friday?.checked && !saturday?.checked && !cannotAttend?.checked) {
+      event.preventDefault();
+      setClientError(attendanceError);
+      return;
+    }
+
+    setClientError(null);
+  }
+
+  const error = clientError ?? state.error;
 
   return (
     <form
       ref={formRef}
       action={formAction}
+      onSubmit={handleSubmit}
       className="flex w-full max-w-md flex-col gap-4 text-foreground"
     >
       <UnderlineField
@@ -57,6 +88,11 @@ export function RsvpForm() {
           name="friday"
           label="Jag kommer på fredagen också"
         />
+        <SquareCheckbox
+          id="cannot_attend"
+          name="cannot_attend"
+          label="Jag kan tyvärr inte komma"
+        />
       </div>
 
       <UnderlineField
@@ -78,9 +114,9 @@ export function RsvpForm() {
       </div>
       <UnderlineField id="notes" name="notes" label="Övrigt" />
 
-      {state.error ? (
+      {error ? (
         <p role="alert" className="text-heading-alt">
-          {state.error}
+          {error}
         </p>
       ) : null}
 

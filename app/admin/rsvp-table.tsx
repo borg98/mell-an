@@ -13,6 +13,7 @@ type SortKey =
   | "email"
   | "friday"
   | "saturday"
+  | "cannot_attend"
   | "food_preferences"
   | "song"
   | "notes"
@@ -26,6 +27,7 @@ const COLUMNS: { key: SortKey; label: string }[] = [
   { key: "email", label: "E-post" },
   { key: "friday", label: "Fredag" },
   { key: "saturday", label: "Lördag" },
+  { key: "cannot_attend", label: "Kan inte" },
   { key: "food_preferences", label: "Matpreferenser" },
   { key: "song", label: "Önskelåt" },
   { key: "notes", label: "Övrigt" },
@@ -62,6 +64,8 @@ function sortValue(rsvp: Rsvp, key: SortKey): string | number | boolean {
       return rsvp.friday;
     case "saturday":
       return rsvp.saturday;
+    case "cannot_attend":
+      return rsvp.cannot_attend;
     case "food_preferences":
       return rsvp.food_preferences ?? "";
     case "song":
@@ -106,6 +110,7 @@ function buildCsv(rsvps: Rsvp[]): string {
     "E-post",
     "Fredag",
     "Lördag",
+    "Kan inte",
     "Matpreferenser",
     "Önskelåt",
     "Övrigt",
@@ -119,6 +124,7 @@ function buildCsv(rsvps: Rsvp[]): string {
       rsvp.email,
       yesNo(rsvp.friday),
       yesNo(rsvp.saturday),
+      yesNo(rsvp.cannot_attend),
       rsvp.food_preferences ?? "",
       formatSong(rsvp),
       rsvp.notes ?? "",
@@ -218,6 +224,7 @@ export function RsvpTable({ rsvps }: Props) {
                 <td className="px-2 py-2">{rsvp.email}</td>
                 <td className="px-2 py-2">{yesNo(rsvp.friday)}</td>
                 <td className="px-2 py-2">{yesNo(rsvp.saturday)}</td>
+                <td className="px-2 py-2">{yesNo(rsvp.cannot_attend)}</td>
                 <td className="px-2 py-2 whitespace-pre-wrap">
                   {rsvp.food_preferences ?? ""}
                 </td>

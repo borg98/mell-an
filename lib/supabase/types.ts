@@ -5,6 +5,7 @@ export type Rsvp = {
   email: string;
   friday: boolean;
   saturday: boolean;
+  cannot_attend: boolean;
   food_preferences: string | null;
   song_title: string | null;
   song_artist: string | null;
@@ -18,6 +19,7 @@ export type CreateRsvpInput = {
   email: string;
   friday: boolean;
   saturday: boolean;
+  cannot_attend: boolean;
   food_preferences?: string | null;
   song_title?: string | null;
   song_artist?: string | null;
@@ -36,6 +38,7 @@ export type Database = {
           email: string;
           friday: boolean;
           saturday: boolean;
+          cannot_attend: boolean;
           food_preferences?: string | null;
           song_title?: string | null;
           song_artist?: string | null;
