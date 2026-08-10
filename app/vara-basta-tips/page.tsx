@@ -2,6 +2,8 @@ import Image from "next/image";
 import { TipsCard, TipsCardProps } from "@/components/tips-card";
 import { InlineSvg } from "@/components/inline-svg";
 
+const cn = (...classes: string[]): string => classes.filter(Boolean).join(" ");
+
 const tips: TipsCardProps[] = [
     {
         title: "Caminito Del Rey",
@@ -16,7 +18,7 @@ const tips: TipsCardProps[] = [
     {
         title: "Benalmadena Puerto Marina",
         description: "Den lille hamnen i Benalmadena som består av vita hus, båtar och mängder av irländska barer.",
-        image: ""
+        image: "/images/caminito-del-rey.jpeg"
     },
     {
         title: "Ronda",
@@ -37,7 +39,7 @@ function getTipsCardClassName(index: number): string {
 }
 
 export default function VaraBastaTipsPage() {
-    return <main className="min-h-dvh flex flex-col gap-8 items-center">
+    return <main className="flex flex-col gap-8 items-center">
         <h1 className="text-[14vw] md:text-[70px] text-center text-heading">
             Vara Bästa Tips
         </h1>
