@@ -1,7 +1,9 @@
+import { InlineSvg } from "@/components/inline-svg";
+
 export default function FragorOchSvarPage() {
     return (
         <main className="mx-auto max-w-6xl pt-8">
-            <h1 className="text-[14vw] md:text-[153px] text-center text-heading">
+            <h1 className="text-[14vw] md:text-[70px] text-center text-heading">
                 Frågor & Svar
             </h1>
             <div className="flex flex-col gap-4 mt-8">
@@ -22,6 +24,9 @@ export default function FragorOchSvarPage() {
                     <p>Vi älskar era barn och de får gärna följa med på fredagen men på bröllopsdagen älskar vi era barnvakter.</p>
                 </div>
 
+            </div>
+            <div className="relative w-full flex justify-center mt-16">
+                <InlineSvg src="/art/car.svg" alt="Car" className="max-w-md" />
             </div>
         </main>
     )

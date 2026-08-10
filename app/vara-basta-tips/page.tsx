@@ -25,6 +25,17 @@ const tips: TipsCardProps[] = [
     }
 ]
 
+function getTipsCardClassName(index: number): string {
+    switch (index) {
+        case 1:
+            return "object-bottom";
+        case 3:
+            return "object-bottom-right"
+        default:
+            return "";
+    }
+}
+
 export default function VaraBastaTipsPage() {
     return <main className="min-h-dvh flex flex-col gap-8 items-center">
         <h1 className="text-[14vw] md:text-[70px] text-center text-heading">
@@ -48,8 +59,9 @@ export default function VaraBastaTipsPage() {
         <div className="flex flex-col gap-8 w-full">
             <h2 className="text-heading-alt text-4xl text-left mt-4">Utflykter</h2>
 
-            {tips.map((tip) => (
-                <TipsCard key={tip.title} {...tip} />
+            {tips.map((tip, i) => (
+                <TipsCard key={tip.title} {...tip} className={getTipsCardClassName(i)} />
+
             ))}
 
         </div>
