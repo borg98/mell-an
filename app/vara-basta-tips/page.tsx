@@ -26,8 +26,8 @@ const tips: TipsCardProps[] = [
 ]
 
 export default function VaraBastaTipsPage() {
-    return <main className="min-h-dvh flex flex-col gap-8">
-        <h1 className="text-[14vw] md:text-[153px] text-right text-heading">
+    return <main className="min-h-dvh flex flex-col gap-8 items-center">
+        <h1 className="text-[14vw] md:text-[70px] text-center text-heading">
             Vara Bästa Tips
         </h1>
         <div className="flex flex-col gap-4">
@@ -54,8 +54,8 @@ export default function VaraBastaTipsPage() {
 
         </div>
 
-        <div className="relative w-full">
-            <InlineSvg src="/art/fountain.svg" alt="Fountain" />
+        <div className="relative w-full flex justify-center mt-16">
+            <InlineSvg src="/art/fountain.svg" alt="Fountain" className="max-w-md" />
         </div>
     </main>;
 }

@@ -66,12 +66,12 @@ export function CountdownTimer({ targetDate, className }: CountdownTimerProps) {
       {UNITS.map(({ key, label }) => (
         <div
           key={key}
-          className="flex min-w-14 flex-col items-center sm:min-w-18"
+          className="flex min-w-10 flex-col items-center"
         >
-          <span className="text-[10vw] tabular-nums leading-none tracking-tight text-black sm:text-5xl">
+          <span className="text-[30px] tabular-nums leading-none tracking-tight text-black lg:text-[50px]">
             {pad(display[key])}
           </span>
-          <span className="mt-2 text-[2vw] uppercase tracking-[0.18em] text-muted sm:text-xs">
+          <span className="mt-2 text-[8px] uppercase tracking-[0.18em] text-muted lg:text-[12px]">
             {label}
           </span>
         </div>

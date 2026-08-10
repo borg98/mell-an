@@ -52,7 +52,7 @@ export function RsvpForm() {
       ref={formRef}
       action={formAction}
       onSubmit={handleSubmit}
-      className="flex w-full max-w-md flex-col gap-4 text-foreground"
+      className="grid w-full grid-cols-1 gap-4 text-foreground lg:grid-cols-2 lg:gap-x-8 lg:gap-y-5"
     >
       <UnderlineField
         id="first_name"
@@ -68,16 +68,18 @@ export function RsvpForm() {
         required
         autoComplete="family-name"
       />
-      <UnderlineField
-        id="email"
-        name="email"
-        label="E-post"
-        type="email"
-        required
-        autoComplete="email"
-      />
+      <div className="lg:col-span-2">
+        <UnderlineField
+          id="email"
+          name="email"
+          label="E-post"
+          type="email"
+          required
+          autoComplete="email"
+        />
+      </div>
 
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-3 lg:col-span-2 lg:flex-row lg:flex-wrap lg:gap-x-8 lg:gap-y-3">
         <SquareCheckbox
           id="saturday"
           name="saturday"
@@ -95,44 +97,48 @@ export function RsvpForm() {
         />
       </div>
 
-      <UnderlineField
-        id="food_preferences"
-        name="food_preferences"
-        label="Matpreferenser / allergier"
-      />
-      <div className="grid grid-cols-2 gap-4">
+      <div className="lg:col-span-2">
         <UnderlineField
-          id="song_title"
-          name="song_title"
-          label="Önskelåt – titel"
-        />
-        <UnderlineField
-          id="song_artist"
-          name="song_artist"
-          label="Önskelåt – artist"
+          id="food_preferences"
+          name="food_preferences"
+          label="Matpreferenser / allergier"
         />
       </div>
-      <UnderlineField id="notes" name="notes" label="Övrigt" />
+      <UnderlineField
+        id="song_title"
+        name="song_title"
+        label="Önskelåt – titel"
+      />
+      <UnderlineField
+        id="song_artist"
+        name="song_artist"
+        label="Önskelåt – artist"
+      />
+      <div className="lg:col-span-2">
+        <UnderlineField id="notes" name="notes" label="Övrigt" />
+      </div>
 
       {error ? (
-        <p role="alert" className="text-heading-alt">
+        <p role="alert" className="text-heading-alt lg:col-span-2">
           {error}
         </p>
       ) : null}
 
       {state.success ? (
-        <p role="status" className="text-foreground">
+        <p role="status" className="text-foreground lg:col-span-2">
           Tack! Din OSA är skickad.
         </p>
       ) : null}
 
-      <button
-        type="submit"
-        disabled={pending}
-        className="mt-2 w-full bg-heading px-8 py-3 text-background transition-opacity disabled:opacity-60 rounded-md hover:opacity-90 hover:cursor-pointer"
-      >
-        {pending ? "Skickar…" : "Skicka OSA"}
-      </button>
+      <div className="mt-2 lg:col-span-2 lg:flex lg:justify-end">
+        <button
+          type="submit"
+          disabled={pending}
+          className="w-full bg-heading px-8 py-3 text-background transition-opacity disabled:opacity-60 rounded-md hover:opacity-90 hover:cursor-pointer lg:w-auto lg:min-w-48"
+        >
+          {pending ? "Skickar…" : "Skicka OSA"}
+        </button>
+      </div>
     </form>
   );
 }

@@ -2,7 +2,7 @@ import { InlineSvg } from "@/components/inline-svg";
 
 export default function KorschemaPage() {
     return <main className="h-[calc(100dvh-64px)] flex flex-col items-center gap-8">
-        <h1 className="text-[14vw] md:text-[153px] text-right text-heading">
+        <h1 className="text-[14vw] md:text-[70px] text-right text-heading">
             Körschema
         </h1>
         <div className="flex flex-col gap-4">

@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function BoendenPage() {
     return <main className="min-h-[calc(100dvh-64px)] flex flex-col items-center gap-8">
-        <h1 className="text-[14vw] md:text-[153px] text-heading text-center">
+        <h1 className="text-[14vw] md:text-[70px] text-heading text-center">
             Location & Boenden
         </h1>
         <div className="flex flex-col gap-6">
@@ -23,7 +23,7 @@ export default function BoendenPage() {
                 <Link className="bg-heading text-background px-4 py-2 rounded-md" href="https://blankko.es/en/" target="_blank">Hemsida</Link>
             </div>
         </div>
-        <InlineSvg src="/art/castle.svg" alt="Castle" />
+        <InlineSvg src="/art/castle.svg" alt="Castle" className="max-w-md" />
         <div className="flex flex-col gap-6 w-full mb-16">
             <h2 className="text-heading text-5xl">Boenden</h2>
             <h2 className="text-heading text-4xl">Vi återkommer...</h2>

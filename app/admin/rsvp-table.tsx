@@ -52,6 +52,10 @@ function yesNo(value: boolean): string {
   return value ? "Ja" : "Nej";
 }
 
+function cannotAttendLabel(value: boolean): string {
+  return value ? "kommer inte" : "";
+}
+
 function sortValue(rsvp: Rsvp, key: SortKey): string | number | boolean {
   switch (key) {
     case "first_name":
@@ -124,7 +128,7 @@ function buildCsv(rsvps: Rsvp[]): string {
       rsvp.email,
       yesNo(rsvp.friday),
       yesNo(rsvp.saturday),
-      yesNo(rsvp.cannot_attend),
+      cannotAttendLabel(rsvp.cannot_attend),
       rsvp.food_preferences ?? "",
       formatSong(rsvp),
       rsvp.notes ?? "",
@@ -224,7 +228,9 @@ export function RsvpTable({ rsvps }: Props) {
                 <td className="px-2 py-2">{rsvp.email}</td>
                 <td className="px-2 py-2">{yesNo(rsvp.friday)}</td>
                 <td className="px-2 py-2">{yesNo(rsvp.saturday)}</td>
-                <td className="px-2 py-2">{yesNo(rsvp.cannot_attend)}</td>
+                <td className="px-2 py-2">
+                  {cannotAttendLabel(rsvp.cannot_attend)}
+                </td>
                 <td className="px-2 py-2 whitespace-pre-wrap">
                   {rsvp.food_preferences ?? ""}
                 </td>
