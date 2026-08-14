@@ -1,7 +1,11 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { setGuestSession, verifyGuestPassword } from "@/lib/auth/guest";
+import {
+  setGuestSession,
+  setGuestWelcomeFlash,
+  verifyGuestPassword,
+} from "@/lib/auth/guest";
 
 export type LoginState = {
   error: string | null;
@@ -23,9 +27,10 @@ export async function loginGuest(
     }
 
     await setGuestSession();
+    await setGuestWelcomeFlash();
   } catch {
     return { error: "Något gick fel. Försök igen." };
   }
 
-  redirect("/?welcome=1");
+  redirect("/");
 }

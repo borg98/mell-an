@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 
 export const GUEST_COOKIE_NAME = "guest_session";
 export const GUEST_COOKIE_MAX_AGE = 60 * 60 * 24 * 180; // 180 days (~6 months)
+export const GUEST_WELCOME_COOKIE_NAME = "guest_welcome";
 
 function getSitePassword(): string | null {
   return process.env.SITE_PASSWORD || null;
@@ -67,7 +68,30 @@ export async function setGuestSession(): Promise<void> {
   });
 }
 
+/** One-time flag set only on successful password login. */
+export async function setGuestWelcomeFlash(): Promise<void> {
+  const cookieStore = await cookies();
+  cookieStore.set(GUEST_WELCOME_COOKIE_NAME, "1", {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === "production",
+    sameSite: "lax",
+    path: "/",
+    maxAge: 60,
+  });
+}
+
+export async function hasGuestWelcomeFlash(): Promise<boolean> {
+  const cookieStore = await cookies();
+  return cookieStore.get(GUEST_WELCOME_COOKIE_NAME)?.value === "1";
+}
+
+export async function clearGuestWelcomeFlash(): Promise<void> {
+  const cookieStore = await cookies();
+  cookieStore.delete(GUEST_WELCOME_COOKIE_NAME);
+}
+
 export async function clearGuestSession(): Promise<void> {
   const cookieStore = await cookies();
   cookieStore.delete(GUEST_COOKIE_NAME);
+  cookieStore.delete(GUEST_WELCOME_COOKIE_NAME);
 }

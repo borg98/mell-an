@@ -1,34 +1,28 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { dismissGuestWelcome } from "@/app/login/welcome-actions";
 
 type Phase = "hidden" | "enter" | "hold" | "exit";
 
-export function WelcomeScreen() {
-  const searchParams = useSearchParams();
-  const pathname = usePathname();
-  const router = useRouter();
-  const [phase, setPhase] = useState<Phase>("hidden");
+export function WelcomeScreen({ show }: { show: boolean }) {
+  const [phase, setPhase] = useState<Phase>(show ? "enter" : "hidden");
 
   useEffect(() => {
-    if (searchParams.get("welcome") !== "1") return;
+    if (!show) return;
 
-    setPhase("enter");
+    void dismissGuestWelcome();
 
     const holdTimer = window.setTimeout(() => setPhase("hold"), 700);
     const exitTimer = window.setTimeout(() => setPhase("exit"), 2200);
-    const hideTimer = window.setTimeout(() => {
-      setPhase("hidden");
-      router.replace(pathname, { scroll: false });
-    }, 3000);
+    const hideTimer = window.setTimeout(() => setPhase("hidden"), 3000);
 
     return () => {
       window.clearTimeout(holdTimer);
       window.clearTimeout(exitTimer);
       window.clearTimeout(hideTimer);
     };
-  }, [pathname, router, searchParams]);
+  }, [show]);
 
   if (phase === "hidden") return null;
 
