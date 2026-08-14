@@ -10,7 +10,7 @@ const libreCaslonDisplay = Libre_Caslon_Display({
 });
 
 export const metadata: Metadata = {
-  title: "mell-an",
+  title: "💍 Melissa & Anton",
   description: "",
 };
 

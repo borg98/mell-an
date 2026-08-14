@@ -62,7 +62,7 @@ export default function VaraBastaTipsPage() {
             <h2 className="text-heading-alt text-4xl text-left mt-4">Utflykter</h2>
 
             {tips.map((tip, i) => (
-                <TipsCard key={tip.title} {...tip} className={getTipsCardClassName(i)} />
+                <TipsCard key={tip.title} {...tip} className={cn("object-cover h-full", getTipsCardClassName(i))} />
 
             ))}
 

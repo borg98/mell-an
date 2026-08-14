@@ -14,10 +14,10 @@ export default function BoendenPage() {
             </div>
             <div className="grid grid-cols-2 gap-4">
                 <div className="relative w-full aspect-3/4">
-                    <Image src="/images/lokal1.jpeg" alt="Blankko" fill className="object-cover object-bottom-left" />
+                    <Image src="/images/lokal1.jpeg" alt="Blankko" fill priority sizes="100vw" className="object-cover object-bottom-left" />
                 </div>
                 <div className="relative w-full aspect-3/4">
-                    <Image src="/images/lokal2.jpeg" alt="Blankko" fill className="object-cover object-bottom-left" />
+                    <Image src="/images/lokal2.jpeg" alt="Blankko" fill priority sizes="100vw" className="object-cover object-bottom-left" />
                 </div>
             </div>
             <p>Anton ville ha en lokal i bergen och Melissa ville ha en lokal vid havet, så vi kompromissade och valde en lokal precis vid havet! Med Medelhavet som granne och en solnedgång som (förhoppningsvis!) levererar känns det som den perfekta platsen för att säga ja och sedan fira ordentligt tillsammans med er.</p>
