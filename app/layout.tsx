@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Libre_Caslon_Display } from "next/font/google";
-import { SiteMenu } from "@/components/site-menu";
+import { SiteShell } from "@/components/site-shell";
 import "./globals.css";
 
 const libreCaslonDisplay = Libre_Caslon_Display({
@@ -22,8 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={libreCaslonDisplay.className}>
       <body className="px-8 pb-8 flex flex-col justify-center items-center bg-background">
-        <SiteMenu />
-        {children}
+        <SiteShell>{children}</SiteShell>
       </body>
     </html>
   );
