@@ -18,7 +18,7 @@ const tips: TipsCardProps[] = [
     {
         title: "Benalmadena Puerto Marina",
         description: "Den lille hamnen i Benalmadena som består av vita hus, båtar och mängder av irländska barer.",
-        image: "/images/caminito-del-rey.jpeg"
+        image: "/images/hamnen.jpeg"
     },
     {
         title: "Ronda",
@@ -41,7 +41,7 @@ function getTipsCardClassName(index: number): string {
 export default function VaraBastaTipsPage() {
     return <main className="flex flex-col gap-8 items-center">
         <h1 className="text-[14vw] md:text-[70px] text-center text-heading">
-            Vara Bästa Tips
+            Våra Bästa Tips
         </h1>
         <div className="flex flex-col gap-4">
             <h2 className="text-heading-alt text-4xl text-left mb-4">Restauranger</h2>

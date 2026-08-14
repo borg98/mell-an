@@ -50,7 +50,7 @@ export default function Home() {
             Vi gifter oss…
             <br />
             <br />… och det vill vi fira med just dig! Den 8 maj 2027 gifter
-            vi oss i Spanien, Benalmadena. Save the date och håll span på
+            vi oss i Benalmadena, Spanien. Save the date och håll span på
             hemsidan där vi uppdaterar med mer information.
           </p>
           <div className="relative aspect-3/4 h-full w-full lg:w-1/2">
