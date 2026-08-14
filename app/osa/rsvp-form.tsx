@@ -52,7 +52,7 @@ export function RsvpForm() {
       ref={formRef}
       action={formAction}
       onSubmit={handleSubmit}
-      className="grid w-full grid-cols-1 gap-4 text-foreground lg:grid-cols-2 lg:gap-x-8 lg:gap-y-5"
+      className="grid w-full grid-cols-1 gap-6 text-foreground lg:grid-cols-2 lg:gap-x-8 lg:gap-y-5"
     >
       <UnderlineField
         id="first_name"
@@ -79,7 +79,7 @@ export function RsvpForm() {
         />
       </div>
 
-      <div className="flex flex-col gap-3 lg:col-span-2 lg:flex-row lg:flex-wrap lg:gap-x-8 lg:gap-y-3">
+      <div className="flex flex-col gap-3 my-4 lg:col-span-2 lg:flex-row lg:flex-wrap lg:gap-x-8 lg:gap-y-3">
         <SquareCheckbox
           id="saturday"
           name="saturday"
@@ -97,13 +97,14 @@ export function RsvpForm() {
         />
       </div>
 
-      <div className="lg:col-span-2">
+      <div className="lg:col-span-2 mb-6">
         <UnderlineField
           id="food_preferences"
           name="food_preferences"
           label="Matpreferenser / allergier"
         />
       </div>
+      <h2 className="text-title-sm lg:col-span-2 mt-6">Jag lovar att dansa om jag får höra…</h2>
       <UnderlineField
         id="song_title"
         name="song_title"
@@ -114,7 +115,7 @@ export function RsvpForm() {
         name="song_artist"
         label="Önskelåt – artist"
       />
-      <div className="lg:col-span-2">
+      <div className="lg:col-span-2 mt-6">
         <UnderlineField id="notes" name="notes" label="Övrigt" />
       </div>
 

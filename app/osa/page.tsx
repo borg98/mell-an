@@ -6,6 +6,7 @@ export default function OsaPage() {
             <h1 className="w-full text-center text-[14vw] text-heading md:text-[70px]">
                 OSA
             </h1>
+            <p className="text-center text-body-lg">OSA senast 31 januari 2027 och fyll i formuläret för respektive gäst</p>
             <div className="w-full">
                 <RsvpForm />
             </div>
