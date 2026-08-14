@@ -2,7 +2,7 @@ import { InlineSvg } from "@/components/inline-svg";
 
 export default function FragorOchSvarPage() {
     return (
-        <main className="mx-auto max-w-6xl px-16 pt-8">
+        <main className="max-w-6xl lg:px-16 pt-8">
             <h1 className="text-[14vw] md:text-[70px] text-center text-heading">
                 Frågor & Svar
             </h1>
