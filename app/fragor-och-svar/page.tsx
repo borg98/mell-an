@@ -2,7 +2,7 @@ import { InlineSvg } from "@/components/inline-svg";
 
 export default function FragorOchSvarPage() {
     return (
-        <main className="mx-auto max-w-6xl pt-8">
+        <main className="mx-auto max-w-6xl px-16 pt-8">
             <h1 className="text-[14vw] md:text-[70px] text-center text-heading">
                 Frågor & Svar
             </h1>
@@ -30,7 +30,7 @@ export default function FragorOchSvarPage() {
                     <h2 className="text-title-sm text-2xl">Barn</h2>
                     <p>Vi älskar era barn och de får gärna följa med på fredagen men på bröllopsdagen älskar vi era barnvakter.</p>
                 </div>
-
+                <p className="text-center text-body-lg mt-16">Om det skulle vara några frågor om bröllopet är det självklart bara att höra av sig till oss. Puss & kram och hoppas vi ses i maj! </p>
             </div>
             <div className="relative w-full flex justify-center mt-16">
                 <InlineSvg src="/art/car.svg" alt="Car" className="max-w-md" />
