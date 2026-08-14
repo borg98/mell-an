@@ -40,9 +40,8 @@ export default function BoendenPage() {
                 <Link className="bg-heading text-background px-4 py-2 rounded-md" href="https://www.hotelbenalma.com/en/restaurants-and-bars/nix-sky-bar/" target="_blank">Hemsida</Link>
             </div>
         </div>
-        <InlineSvg src="/art/castle.svg" alt="Castle" className="max-w-md" />
-        <div className="flex flex-col gap-6 w-full mb-16">
-            <h2 className="text-heading text-5xl">Boenden</h2>
+        <div className="flex flex-col gap-6 w-full">
+            <h2 className="text-heading text-5xl mt-12">Boenden</h2>
             <p className="text-heading-alt text-2xl">Några tips nära lokalen:</p>
             <ul className="list-disc list-inside">
                 <li>Hotel Benalma Costa Del Sol</li>
@@ -51,5 +50,6 @@ export default function BoendenPage() {
             </ul>
             <p>För dig som vill bo mer i ”centrum” med större utbud av butiker och restauranger, finns mängder av hotell i närheten av Bil Bil Beach samt Benalmadena Puerto Marina.</p>
         </div>
+        <InlineSvg src="/art/castle.svg" alt="Castle" className="max-w-md" />
     </main>;
 }
