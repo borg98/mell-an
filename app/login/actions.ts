@@ -27,5 +27,5 @@ export async function loginGuest(
     return { error: "Något gick fel. Försök igen." };
   }
 
-  redirect("/");
+  redirect("/?welcome=1");
 }
