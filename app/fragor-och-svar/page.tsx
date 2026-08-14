@@ -17,7 +17,14 @@ export default function FragorOchSvarPage() {
                 </div>
                 <div className="flex flex-col gap-2">
                     <h2 className="text-title-sm text-2xl">Klädkod</h2>
-                    <p>Kavaj</p>
+                    <ul>
+                        <li>Fredag: Sommarfin</li>
+                        <li>Lördag: Kavaj</li>
+                    </ul>
+                </div>
+                <div className="flex flex-col gap-2">
+                    <h2 className="text-title-sm text-2xl">Gåvor</h2>
+                    <p>Vi önskar oss inga presenter - att få fira den här dagen med er är den finaste gåvan vi kan tänka oss!</p>
                 </div>
                 <div className="flex flex-col gap-2">
                     <h2 className="text-title-sm text-2xl">Barn</h2>
