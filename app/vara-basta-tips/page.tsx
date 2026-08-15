@@ -24,7 +24,11 @@ const tips: TipsCardProps[] = [
         title: "Ronda",
         description: "Mysig stad med ”dramatisk klippbrant” (rakt av kopierat från Google). Perfekt för den som vill ta en dagsutflykt och strosa i mysig by med cool utsikt.",
         image: "/images/ronda.jpeg"
-    }
+    },
+    {
+        title: "Benalmadena Cable Car",
+        description: "Turist, javisst! Men fin utsikt på toppen!",
+    },
 ]
 
 function getTipsCardClassName(index: number): string {
