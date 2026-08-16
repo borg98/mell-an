@@ -12,10 +12,6 @@ export default function FragorOchSvarPage() {
                     <p>Flyg till Malaga är absolut smidigast och en taxiresa från flygplatsen på 20-30 min</p>
                 </div>
                 <div className="flex flex-col gap-2">
-                    <h2 className="text-title-sm text-2xl">Boende</h2>
-                    <p>(Vi återkommer)</p>
-                </div>
-                <div className="flex flex-col gap-2">
                     <h2 className="text-title-sm text-2xl">Klädkod</h2>
                     <ul>
                         <li>Fredag: Sommarfin</li>

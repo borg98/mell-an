@@ -19,7 +19,7 @@ export function TipsCard({ title, description, image, className = "" }: TipsCard
     }
     return (
         <>
-            <div className="grid grid-cols-2 gap-4 w-full">
+            <div className="grid grid-cols-2 gap-4 w-full items-center">
                 <div className="flex flex-col gap-2">
                     <h2 className="text-title-sm text-2xl">{title}</h2>
                     <p>{description}</p>

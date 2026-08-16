@@ -34,7 +34,6 @@ export default function BoendenPage() {
             <div className="relative w-full aspect-video">
                 <Image src="/images/nix-bar.jpg" alt="Nix Skybar" fill className="object-cover object-center" />
             </div>
-            <p>Anton ville ha en lokal i bergen och Melissa ville ha en lokal vid havet, så vi kompromissade och valde en lokal precis vid havet! Med Medelhavet som granne och en solnedgång som (förhoppningsvis!) levererar känns det som den perfekta platsen för att säga ja och sedan fira ordentligt tillsammans med er.</p>
             <div className="flex gap-4">
                 <Link className="bg-heading text-background px-4 py-2 rounded-md" href="https://www.google.com/maps/place/Hotel+Benalma+Costa+del+Sol/@36.579165,-4.5659199,696m/data=!3m2!1e3!4b1!4m9!3m8!1s0xd72e3331e5ca4a3:0x6ff8baba73acf798!5m2!4m1!1i2!8m2!3d36.579165!4d-4.563345!16s%2Fg%2F11fhqldcp9?entry=ttu&g_ep=EgoyMDI2MDgxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank">Google Maps</Link>
                 <Link className="bg-heading text-background px-4 py-2 rounded-md" href="https://www.hotelbenalma.com/en/restaurants-and-bars/nix-sky-bar/" target="_blank">Hemsida</Link>

@@ -8,7 +8,7 @@ const NAV_LINKS = [
   { href: "/korschema", label: "Körschema" },
   { href: "/boenden", label: "Location & Boenden" },
   { href: "/toastmasters", label: "Toastmasters" },
-  { href: "/vara-basta-tips", label: "Vara Bästa Tips" },
+  { href: "/vara-basta-tips", label: "Våra Bästa Tips" },
   { href: "/osa", label: "OSA" },
   { href: "/fragor-och-svar", label: "Frågor & Svar" },
 ] as const;
