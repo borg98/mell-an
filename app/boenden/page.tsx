@@ -3,11 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function BoendenPage() {
-    return <main className="min-h-[calc(100dvh-64px)] flex flex-col items-center gap-8">
+    return <main className="min-h-[calc(100dvh-64px)] flex flex-col items-center gap-10">
         <h1 className="text-[14vw] md:text-[70px] text-heading text-center">
             Location & Boenden
         </h1>
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-6 w-full">
             <div className="w-full flex flex-col gap-2">
                 <h3 className="text-heading text-2xl">Lördag</h3>
                 <h2 className="text-heading-alt text-5xl">Blankko</h2>
@@ -26,7 +26,7 @@ export default function BoendenPage() {
                 <Link className="bg-heading text-background px-4 py-2 rounded-md" href="https://blankko.es/en/" target="_blank">Hemsida</Link>
             </div>
         </div>
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-6 w-full">
             <div className="w-full flex flex-col gap-2">
                 <h3 className="text-heading text-2xl">Fredag</h3>
                 <h2 className="text-heading-alt text-5xl">Hotel Benalma, Nix Skybar</h2>
@@ -40,10 +40,10 @@ export default function BoendenPage() {
             </div>
         </div>
         <div className="flex flex-col gap-6 w-full">
-            <h2 className="text-heading text-5xl mt-12">Boenden</h2>
+            <h2 className="text-heading text-5xl mt-6">Boenden</h2>
             <p className="text-heading-alt text-2xl">Några tips nära lokalen:</p>
             <ul className="list-disc list-inside">
-                <li>Hotel Benalma Costa Del Sol</li>
+                <li>Hotel Benalma Costa Del Sol (10% rabatt för bröllopsgäster - rabattkod kommer)</li>
                 <li>First Flatotel international</li>
                 <li>Vive Costa Azul (oklart hur långt i förväg de tar emot bokningar, välkomna till Spanien :))</li>
             </ul>
